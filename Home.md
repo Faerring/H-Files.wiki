@@ -8,4 +8,5 @@ Le bug numéro 1 a été réglé.
 
 ### [BUG] Problème de connexion
 Attention un bug est empêchant la connexion est entrain d'être régler, le site est en maintenance pour 2 heures
+
 Fait le 21/03/2020 à 16:05
